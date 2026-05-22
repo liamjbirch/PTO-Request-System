@@ -1,0 +1,6 @@
+runtime: nodejs20
+instance_class: F1
+
+# The 'start' script in package.json will be executed automatically.
+# No handlers are strictly needed as server.js handles routing, 
+# but we can add them for better static performance if desired.

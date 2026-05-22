@@ -1,0 +1,12 @@
+{
+  "name": "codestack-pto-portal",
+  "version": "1.0.0",
+  "description": "PTO Portal for CodeStack Systems",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
